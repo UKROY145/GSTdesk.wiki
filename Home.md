@@ -1,4 +1,5 @@
-# Welcome to GST Desk ### – Your Trusted Taxation & Financial Partner
+# Welcome to GST Desk 
+### Your Trusted Taxation & Financial Partner
 
 ### At GST Desk, we are committed to providing seamless and efficient taxation and financial services. With a team of experienced professionals, we ensure that your GST compliance, income tax filing, TDS management, accounting, and investment planning are handled with accuracy and efficiency.
 
